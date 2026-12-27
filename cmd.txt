@@ -1,0 +1,1 @@
+python -m nuitka --standalone --onefile --windows-console-mode=disable --include-package=psutil --include-module=win32com --remove-output --lto=yes --assume-yes-for-downloads core32.py
